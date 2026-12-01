@@ -1,0 +1,57 @@
+<!-- Dropdown -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div class="dropdown">
+        <button class="btn btn-secondary dropdown-toggle" data-bs-toggle="dropdown">
+            --Select Branch--
+        </button>
+        <ul class="dropdown-menu">
+            <li>
+                <a class="dropdown-item" href="#">CST</a>
+            </li>
+            <li>
+                <a class="dropdown-item" href="#">CSE</a>
+            </li>
+            <li>
+                <a class="dropdown-item" href="#">Mech</a>
+            </li>
+            <div class="dropdown-divider"></div>
+            <li>
+                <a class="dropdown-item" href="#">Civil</a>
+            </li>
+            <div class="dropdown-divider"></div>
+        </ul>
+    </div>
+    <hr>
+    <div class="dropdown">
+        <button class="btn btn-secondary dropdown-toggle" data-bs-toggle="dropdown">
+            --Select Branch--
+        </button>
+        <div class="dropdown-menu">
+            <strong class="dropdown-header">Sem-3</strong>
+            <a class="dropdown-item active" href="#">FSD-1</a>
+            <a class="dropdown-item disabled" href="#">FSCP-1</a>
+            <div class="dropdown-divider"></div>
+            <strong class="dropdown-header">Sem-4</strong>
+            <a class="dropdown-item" href="#">FSD-2</a>
+            <a class="dropdown-item" href="#">FSCP-2</a>
+        </div>
+    </div>
+</body>
+</html>

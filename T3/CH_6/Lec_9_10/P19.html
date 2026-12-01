@@ -1,0 +1,121 @@
+<!-- Create a webpage titled "Explore Beautiful Places of Gujarat" using Bootstrap 5. The webpage should display information about three popular tourist destinations: Saputara, Statue of Unity, and Gir National Park.
+Requirements:
+1.	Add a main heading: "Explore Beautiful Places of Gujarat".
+2.	Create three Bootstrap Cards for the given tourist destinations.
+3.	Each card must contain:
+o	A relevant destination image.
+o	Destination name using card-title.
+o	Short description using card-text.
+o	An "Explore More" button using Bootstrap button classes.
+4.	Set the card images to 25% width using bootstrap class.
+5.	Ensure all three card images have equal dimensions.
+6.	Arrange all three cards horizontally using Bootstrap Flexbox classes.
+7.	Below the cards, create an Accordion titled "Travel Information" containing these three sections:
+o	Best Time to Visit
+o	Activities
+o	Travel Tips
+8.	Use appropriate Bootstrap classes to style the webpage.
+ Reference file: Icons_Card_Example-12.doc -->
+
+ <!DOCTYPE html>
+ <html lang="en">
+ 
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+ 
+ 
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+         integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+         integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+         crossorigin="anonymous"></script>
+ </head>
+ 
+ <body>
+
+    <div class="container my-5">
+      
+      <h1 class="text-center text-success mb-4">Explore Beautiful Places of Gujarat</h1>
+
+      <div class="d-flex justify-content-center flex-wrap gap-4 mb-5">
+
+        <div class="card" style="width: 20rem;">
+          <img src="saputara.jpg" class="card-img-top" style="height: 220px; " alt="Saputara">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Saputara</h5>
+            <p class="card-text text-muted">Saputara is a beautiful hill station in Gujarat, surrounded by green hills.</p>
+            <a href="#" class="btn btn-success">Explore More</a>
+          </div>
+        </div>
+
+        <div class="card" style="width: 20rem;">
+          <img src="Statue_of_unity.jpg" class="card-img-top" style="height: 220px; " alt="Statue of Unity">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Statue of Unity</h5>
+            <p class="card-text text-muted">The Statue of Unity is dedicated to Sardar Vallabhbhai Patel.</p>
+            <a href="#" class="btn btn-success">Explore More</a>
+          </div>
+        </div>
+  
+        <div class="card" style="width: 20rem;">
+          <img src="Gir_National_Park.jpg" class="card-img-top" style="height: 220px;" alt="Gir National Park">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Gir National Park</h5>
+            <p class="card-text text-muted">Gir National Park is famous for Asiatic lions and wildlife.</p>
+            <a href="#" class="btn btn-success">Explore More</a>
+          </div>
+        </div>
+  
+      </div>
+
+      <h2 class="text-center text-success mb-4">Travel Information</h2>
+  
+      <div class="accordion" id="travelAccordion">
+  
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingOne">
+            <button class="accordion-button fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+              Best Time to Visit
+            </button>
+          </h2>
+          <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#travelAccordion">
+            <div class="accordion-body">
+              Winter is generally a pleasant season to explore different tourist places in Gujarat.
+            </div>
+          </div>
+        </div>
+  
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingTwo">
+            <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" >
+              Activities
+            </button>
+          </h2>
+          <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#travelAccordion">
+            <div class="accordion-body">
+              Enjoy boating and cable car rides in Saputara, riverfront views and museum tours at the Statue of Unity, and thrilling jeep safaris in Gir National Park.
+            </div>
+          </div>
+        </div>
+  
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingThree">
+            <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+              Travel Tips
+            </button>
+          </h2>
+          <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#travelAccordion">
+            <div class="accordion-body">
+              Book safari permits and monument tickets online in advance, carry light woolens for winter mornings, and stay hydrated during daytime sightseeing.
+            </div>
+          </div>
+        </div>
+  
+      </div>
+  
+    </div>
+  </body>
+  
+</html>
