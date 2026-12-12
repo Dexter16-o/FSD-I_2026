@@ -1,0 +1,201 @@
+<!-- Create a webpage titled "Explore Gujarat" using Bootstrap 5. The webpage should display information about three popular tourist destinations and provide additional information through Bootstrap Modal popups.
+Requirements:
+1. Main Webpage
+•	Add a heading: "Explore Beautiful Places of Gujarat".
+•	Display three destination cards:
+o	Saputara
+o	Statue of Unity
+o	Gir National Park
+•	Each card must contain:
+o	A relevant image.
+o	Destination name using card-title.
+o	Short description using card-text.
+o	An "Explore More" button.
+2. Modal Implementation
+Create three separate modals, one for each destination.
+Each modal must contain:
+•	Modal Header: Display the destination name.
+•	Modal Body: Display additional information about the destination, including:
+o	Location
+o	Famous attractions
+o	Activities
+o	Best time to visit
+•	Modal Footer: Add a Close button.
+3. Button Functionality
+•	Clicking the Saputara card's "Explore More" button should open the Saputara modal.
+•	Clicking the Statue of Unity card's "Explore More" button should open the Statue of Unity modal.
+•	Clicking the Gir National Park card's "Explore More" button should open the Gir modal.
+•	Clicking the Close button should close the respective modal.
+    Take reference of the file: Card_Modal_Example doc
+-->
+
+<!DOCTYPE html>
+ <html lang="en">
+ 
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+ 
+ 
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+         integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+         integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+         crossorigin="anonymous"></script>
+ </head>
+ 
+ <body>
+
+    <div class="container my-5">
+      
+      <h1 class="text-center text-success mb-4">Explore Beautiful Places of Gujarat</h1>
+
+      <div class="d-flex justify-content-center flex-wrap gap-4 mb-5">
+
+        <div class="card" style="width: 20rem;">
+          <img src="saputara.jpg" class="card-img-top" style="height: 220px; " alt="Saputara">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Saputara</h5>
+            <p class="card-text text-muted">Saputara is a beautiful hill station in Gujarat, surrounded by green hills.</p>
+            <a href="#" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#modal1">Explore More</a>
+          </div>
+        </div>
+
+        <div class="card" style="width: 20rem;">
+          <img src="Statue_of_unity.jpg" class="card-img-top" style="height: 220px; " alt="Statue of Unity">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Statue of Unity</h5>
+            <p class="card-text text-muted">The Statue of Unity is dedicated to Sardar Vallabhbhai Patel.</p>
+            <a href="#" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#modal2">Explore More</a>
+          </div>
+        </div>
+  
+        <div class="card" style="width: 20rem;">
+          <img src="Gir_National_Park.jpg" class="card-img-top" style="height: 220px;" alt="Gir National Park">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Gir National Park</h5>
+            <p class="card-text text-muted">Gir National Park is famous for Asiatic lions and wildlife.</p>
+            <a href="#" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#modal3">Explore More</a>
+          </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modal1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-success text-white">
+                    <h1 class="modal-title fs-5">
+                        Saputara
+                    </h1>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <h5 class="text-success">Location</h5>
+                    <p>Saputara, Dang District, Gujarat.</p>
+                    <h5 class="text-success">Famous Attractions</h5>
+                    <p>Saputara Lake, Sunrise Point & sunset Point.</p>
+                    <h5 class="text-success">Activities</h5>
+                    <p>Boating, sightseeing and trekking.</p>
+                    <h5 class="text-success">Best time to Visit</h5>
+                    <p>October to march.</p>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" data-bs-dismiss="modal">
+                        Close
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modal2">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header  bg-primary text-white">
+                    <h1 class="modal-title fs-5">
+                        Statue of Unity
+                    </h1>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <h5 class="text-primary">Location</h5>
+                    <p>Kevadia, Narmada District, Gujarat.</p>    
+                    <h5 class="text-primary">Famous Attractions</h5>
+                    <p>Vally of Flowers, Viewing Gallery and Sardar Sarovar Dam.</p>
+                    <h5 class="text-primary">Activities</h5>
+                    <p>sightseeing, museum visit and riverfront activities.</p>
+                    <h5 class="text-primary">Best time to Visit</h5>
+                    <p>October to February.</p>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" data-bs-dismiss="modal">
+                        Close
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="modal fade" id="modal3">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header  bg-warning">
+                    <h1 class="modal-title fs-5">
+                        Gir national Park
+                    </h1>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <h5 class="text-warning">Location</h5>
+                    <p>Junagadh District, Gujarat.</p>
+                    <h5 class="text-warning">Famous Attractions</h5>
+                    <p>Asiatic Lion and diverse wildlife.</p>
+                    <h5 class="text-warning">Activities</h5>
+                    <p>Wildlife safari, bird watching and nature photography.</p>
+                    <h5 class="text-warning">Best time to Visit</h5>
+                    <p>December to march.</p>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" data-bs-dismiss="modal">
+                        Close
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<a class="btn btn-success d-flex justify-content-center" data-bs-toggle="offcanvas" href="#off1">offcanvas</a>
+    <div class="offcanvas offcanvas-end" id="off1">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title">Gujarat Travel Guide</h5>
+            <button class="btn-close" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div class="accordion" id="exampleone">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#coll1 ">Accordion item 1</button>
+                        </h2>
+                        <div id="coll1" class="accordion-collpase collapse show" data-bs-parent="#exampleone">
+                            <div class="accordion-body">
+                                <strong>India, officially the Republic of India,[j][20] is a country in South Asia. It is the world's seventh-largest country by area and its most populous.[21] Bounded by the Indian Ocean on the south, the Arabian Sea on the southwest, and the Bay of Bengal on the southeast, it shares land borders with Pakistan to the west,[k] China, Nepal, and Bhutan to the north, and Bangladesh and Myanmar to the east. In the Indian Ocean, India is near Sri Lanka and the Maldives.[l]</strong>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#coll2">Accordion item 2</button>
+                        </h2>
+                        <div id="coll2" class="accordion-collpase collapse" data-bs-parent="#exampleone">
+                            <div class="accordion-body">
+                                <strong>Modern humans arrived on the Indian subcontinent from Africa by 55,000 years ago.[23] Settled life emerged in the western margins of the Indus river basin 9,000 years ago, evolving into the Indus Valley Civilisation of the third millennium BCE.[24] By 1200 BCE, an archaic form of Sanskrit, an Indo-European language, diffused into India from the northwest,[25] its earliest hymns containing elements of what would become Hinduism.[26] The pre-existing Dravidian and other languages were gradually superseded in India's northern plains.[27] Across the central stretch of these plains, rapid urbanisation took place, and after 500 BCE a caste-based, hereditary form of social stratification began to solidify as Hinduism took fuller shape.[28] During this period, Buddhism and Jainism arose, proclaiming social orders unlinked to heredity.[29] The subsequent emergence of the loose-knit Maurya and Gupta Empires[30] gave rise to wide-ranging cultural and scientific creativity.[31] However, these eras saw a steady decline in women's status,[32] alongside the eventual institutionalisation of untouchability.[33] In South India, across the first millennium CE, the Middle kingdoms transmitted Dravidian language scripts and cultural traditions to Southeast Asia.[34] Well before the millennium's end, Judaism, Christianity, Islam, and Zoroastrianism had become established on India's southern and western coasts.[35]</strong>
+                            </div>
+                        </div>
+                    </div>
+            </div>
+        </div>
+    </div>
+
+  </body>
+</html>

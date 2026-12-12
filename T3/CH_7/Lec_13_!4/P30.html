@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+</head>
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>  
+
+    <nav class="navbar fixed-top navbar-expand-lg bg-dark navbar-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img src="logo.jpg" style="width: 30px; height: 30px;" class="d-inline-block rounded-circle">
+                My website
+            </a>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nb">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+    
+        <div class="collapse navbar-collapse" id="nb">
+            <ul class="navbar-nav ms-auto mb-2">
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">About</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#">Project</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item active" href="#">Staff</a></li>
+                        <li><a class="dropdown-item disabled" href="#">Company</a></li>
+                        <div class="dropdown-divider"></div>
+                        <strong class="dropdown-header">Services</strong>
+                        <li><a class="dropdown-item" href="#">demo1</a></li>
+                        <li><a class="dropdown-item" href="#">demo2</a></li>
+                        
+                    </ul>
+                </li>
+            </ul>
+        </div>
+        </div>
+    </nav>
+    <div id="carouselcaption" class="carousel slide" data-bs-ride="carousel" data-bs-pause="hover">
+        <div class="carousel-indicators">
+            <button data-bs-target="#carouselcaption" data-bs-slide-to="0" class="active"></button>
+            <button data-bs-target="#carouselcaption" data-bs-slide-to="1"></button>
+            <button data-bs-target="#carouselcaption" data-bs-slide-to="2"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active" data-bs-interval="1000">
+                <img src="Monitor.jpg" class="d-block" style="height: 400px; width: auto;">
+                <div class="carousel-caption"> 
+                    <h5 class="text-dark">Monitor</h5>
+                    <p class="text-dark">Details</p>
+                    <a href="#" class="btn btn-warning">View all</a>
+                </div>
+            </div>
+            <div class="carousel-item" data-bs-interval="1000">
+                <img src="Keyboard.jpg" class="d-block" style="height: 400px; width: auto;">
+                <div class="carousel-caption"> 
+                    <h5 class="text-dark">Keyboard</h5>
+                    <p class="text-dark">Details</p>
+                    <a href="#" class="btn btn-warning">View all</a>
+                </div>
+            </div>
+            <div class="carousel-item" data-bs-interval="1000">
+                <img src="Mouse.jpg" class="d-block" style="height: 400px; width: auto;">
+                <div class="carousel-caption"> 
+                    <h5 class="text-dark">Mouse</h5>
+                    <p class="text-dark">Details</p>
+                    <a href="#" class="btn btn-warning">View all</a>
+                </div>
+            </div>
+            
+        </div>
+        <button class="carousel-control-prev bg-warning" data-bs-target="#carouselcaption" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next bg-warning" data-bs-target="#carouselcaption" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <h1 class="text-center mt-5 mb-4">Explore beautiful places of india</h1>
+    <div class="d-flex flex-row justify-content-around align-items-center p-5">
+        	<div class="card w-25">
+	            <img src="saputara.jpg" class="card-img-top">
+	            <div class="card-body">
+	                <h5 class="card-title">Saputara</h5>
+	            <p class="card-text">Saputara is a beautiful hill station in gujarat surrounded by green hills.</p>
+	            <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#modal1">Explore more</button>
+	            </div>
+            </div>
+        	<div class="card w-25">
+	        <img src="Statue_of_unity.jpg" class="card-img-top">
+	        <div class="card-body">
+	            <h5 class="card-title">Goa</h5>
+	            <p class="card-text">Goa is the best location for beaches</p>
+	            <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#modal2">Explore more</button>
+	        </div>
+            </div>
+
+        	<div class="card w-25">
+	        <img src="Gir_National_Park.jpg" class="card-img-top">
+	        <div class="card-body">
+	            <h5 class="card-title">Taj mahal</h5>
+	            <p class="card-text">Taj mahal is one of the saat ajuba</p>
+	            <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#modal3">Explore more</button>
+	        </div>
+        </div>
+    </div>
+
+    
+    <div class="modal fade" id="modal1">
+        <div class="modal-dialog modal-sm modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-success text-white">
+                    <h1 class="modal-title fs-5">Saputara</h1>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia repellat, assumenda repellendus nisi recusandae ducimus sint hic placeat! Quasi consectetur reiciendis rem illum quisquam quos quo voluptatum libero sit hic
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-info" data-bs-dismiss="modal">close</button>
+                    <button class="btn btn-info">Save changes</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="modal2">
+        <div class="modal-dialog modal-sm modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-success text-white">
+                    <h1 class="modal-title fs-5">Goa</h1>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia repellat, assumenda repellendus nisi recusandae ducimus sint hic placeat! Quasi consectetur reiciendis rem illum quisquam quos quo voluptatum libero sit hic
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-info" data-bs-dismiss="modal">close</button>
+                    <button class="btn btn-info">Save changes</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="modal3">
+        <div class="modal-dialog modal-sm modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-success text-white">
+                    <h1 class="modal-title fs-5">Taj Mahal</h1>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia repellat, assumenda repellendus nisi recusandae ducimus sint hic placeat! Quasi consectetur reiciendis rem illum quisquam quos quo voluptatum libero sit hic
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-info" data-bs-dismiss="modal">close</button>
+                    <button class="btn btn-info">Save changes</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+</body>
+</html>

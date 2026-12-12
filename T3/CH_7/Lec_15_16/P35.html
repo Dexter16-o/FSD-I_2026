@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+    <div class="mb-4">
+        <form>
+            <div class="mb-3">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control" placeholder="Enter Email Address">
+            </div>
+            <div class="mb-3">
+                <label class="form-label">password</label>
+                <input type="password" class="form-control" placeholder="Enter Password">
+            </div>
+            <button class="btn btn-info" type="submit">Go</button>
+        </form>
+    </div>
+    <hr>
+    <h1 class="d-flex justify-content-center">Horizontal Layout</h1>
+    <!-- Horizontal Layout -->
+    <form>
+        <div class="row mb-3">
+            <div class="col-sm-2 ms-4">
+                <label class="col-form-label">Email</label>
+            </div>
+            <div class="col-sm-9">
+                <input type="email" class="form-control" placeholder="Enter Email">
+            </div>
+        </div>
+        <div class="row mb-3">
+            <div class="col-sm-2 ms-4">
+                <label class="col-form-label">Password</label>
+            </div>
+            <div class="col-sm-9">
+                <input type="password" class="form-control" placeholder="Enter Password">
+            </div>
+        </div>
+        <button class="btn btn-info ms-2" type="submit">Login</button>
+    </form>
+    <hr>
+    <h1 class="d-flex justify-content-center">Inline Layout</h1>
+    <!-- inline layout -->
+    <form>
+        <div class="row">
+            <div class="col-sm-4">
+                <input type="email" class="form-control" placeholder="Enter Email">
+            </div>
+            <div class="col-sm-4">
+                <input type="password" class="form-control" placeholder="Enter pwd">
+            </div>
+            <div class="col-sm-4">
+                <button class="btn btn-info" type="submit">Login</button>
+            </div>
+        </div>
+    </form>
+    <hr>
+    <h1 class="d-flex justify-content-center">Form-Floating</h1>
+    <!-- Form-floating -->
+    <form>
+        <div class="row mb-3">
+            <div class="form-floating">
+                <input type="email" class="form-control" placeholder="email">
+                <label class="fw-bold">Email Address</label>
+            </div>
+        </div>
+    </form>
+    <h1 class="d-flex justify-content-center">Disabled Form-Floating</h1>
+    <!-- Disabled -->
+    <form>
+        <div class="row mb-3">
+            <div class="form-floating">
+                <input type="text" class="form-control" placeholder="User Name" disabled>
+                <label class="fw-bold">Username</label>
+            </div>
+        </div>
+    </form>
+    <hr>
+    <h1 class="d-flex justify-content-center">Readonly Plaintext</h1>
+    <!-- Readonly plaintext -->
+    <form>
+        <label class="form-label fw-bold">User ID(Auto assigned)</label>
+        <input type="text" class="form-control-plaintext" value="EMP-11" readonly>
+    </form>
+    <hr>
+    <h1 class="d-flex justify-content-center">Dropdown</h1>
+    <!-- Dropdown -->
+    <form>
+        <div class="form-floating">
+            <select class="form-select">
+                <option value=" ">Select City</option>
+                <option>Ahmedabad</option>
+                <option>Surat</option>
+            </select>
+        </div>
+    </form>
+    <hr>
+    <h1 class="d-flex justify-content-center">Radio Button</h1>
+    <!-- Radio Button -->
+    <form>
+        <label class="form-label fw-bold">Gender</label>
+        <div class="form-check">
+            <input type="radio" name="Gender" class="form-check-input">
+            <label class="form-check-label">Male</label>
+        </div>
+        <div class="form-check">
+            <input type="radio" name="Gender" class="form-check-input">
+            <label class="form-check-label">Female</label>
+        </div>
+    </form>
+    <hr>
+    <h1 class="d-flex justify-content-center">Checkbox</h1>
+    <!-- Checkbox -->
+     <form>
+        <label class="form-label fw-bold">Hobbies</label>
+        <div class="form-check form-check-inline ms-3">
+            <input type="checkbox" class="form-check-input">
+            <label class="form-check-label">Reading</label>
+        </div>
+        <div class="form-check form-check-inline">
+            <input type="checkbox" class="form-check-input">
+            <label class="form-check-label">Travelling</label>
+        </div>
+        <div class="form-check form-check-inline">
+            <input type="checkbox" class="form-check-input">
+            <label class="form-check-label">Singing</label>
+        </div>
+     </form>
+     <hr>
+    <h1 class="d-flex justify-content-center">Switch</h1>
+    <!-- Switch -->
+     <form>
+        <div class="form-check form-switch">
+            <input class="form-check-input" type="checkbox" checked>
+            <label class="form-check-label">Subscribe to Newsletter</label>
+        </div>
+     </form>
+</body>
+
+</html>
