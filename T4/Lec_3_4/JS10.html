@@ -1,0 +1,45 @@
+<!-- Array Methods -->
+<html>
+    <head>
+        <script language="javascript" type="text/javascript">
+            let flower=["lily","lotus"];
+            flower.push("rose");
+            document.write(flower+"<hr>");
+            console.log(flower);
+            let x=flower.pop();
+            document.write("Popped element:"+x+"<hr>")
+            document.write(flower+"<hr>")
+            console.log(flower);
+
+            //map() - Transform each element & return a new array
+            let nums=[1,2,3,4,5]
+            let square=nums.map(num=>num*num)
+            document.write(square+"<hr>")
+            console.log(square)
+
+            //filter() - Returens a new array with elements which satisfy the given conditions
+            let age=[18,15,20,31,24,30]
+            let adult=age.filter(a=>a>=18)
+            document.write(adult+"<hr>")
+
+            //forEach() - runs a function for each element & doesn't return new array
+            let name=["Priya","Ram"]
+            name.forEach(name=>{document.write("Hello"+name+"<hr>")})
+
+            //include() - Value exists in array or not
+            let colors=["Red","Black","Green"]
+            document.write(colors.includes("Green")+"<hr>")
+            document.write(colors.includes("Purple")+"<hr>")
+            
+            //find() - returns the first element that matches the condition
+            let user=[{id:1,name:"Rumi"},
+                      {id:2,name:"Ruhi"}
+                     ];
+            let u=user.find(u=>u.id===2);
+            document.write(u);            
+            // "==" -> Value check
+            // "===" -> value & type both check
+
+        </script>
+    </head>
+</html>

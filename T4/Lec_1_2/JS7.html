@@ -1,0 +1,33 @@
+<html>
+    <head>
+        <script language = "javascript" type = "text/javascript">
+            var a = undefined;
+            var b = 'test';
+            var c = true;
+            var d = 5;
+            var e = null;
+            document.write(typeof(a) + '<br>');
+            document.write(typeof(b) + '<br>');
+            document.write(typeof(c) + '<br>');
+            document.write(typeof(d) + '<br>');
+            document.write(typeof(e) + '<br>');
+
+            var x = 16+4+"xyz";
+            var y = "xyz"+16+4;
+            document.write(x + '<br>');
+            document.write(y + '<br>');
+
+            const person = {
+                firstname : "xyz",
+                lastname : "pqr"//key : value
+            }
+            document.writeln(person.firstname + '<br>');
+            document.writeln(person["lastname"] + '<br>');
+
+            const fruits = ["banana","orange","mango"];
+            document.writeln(fruits[0] + '<br>');
+            document.writeln(fruits.length + '<br>');
+            document.writeln(fruits[fruits.length-1] + '<br>');
+        </script>
+    </head>
+</html>
