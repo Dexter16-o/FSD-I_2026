@@ -1,0 +1,45 @@
+<!-- Pop up Box 
+    1. Alert Box
+    2. Confirm Box
+    3. Prompt Box   -->
+
+<html>
+    <head>
+        <script type="text/javascript" lang="javascript">
+            // 1.Alert Box 
+            function warn(){
+                alert="This is a warning";
+                document.write("Be aware");
+            }
+
+            // 2.Conf Box
+            function conf(){
+                res=confirm("Do you want to continue?")
+
+                if (res==true)
+                {
+                    document.write("User wants to continue")
+                    return true;
+                }
+                else{
+                    document.write("Terminate")
+                    return false
+                }
+            }
+
+            // 3.Prompt box
+            function getval(){
+                var res=prompt("Enter Your name:","Your name here")
+                
+                document.write("You wrote "+res)
+            }
+        </script>
+    </head>
+    <body>
+        <input type="button" value="click here" onclick="warn()"> 
+        <hr>
+        <input type="button" value="click here" onclick="conf()"> 
+        <hr>
+        <input type="button" value="click here" onclick="getval()"> 
+    </body>
+</html>

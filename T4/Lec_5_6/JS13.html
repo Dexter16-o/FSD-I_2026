@@ -1,0 +1,27 @@
+<!--                         Template literal
+        Normal                                       T.L  
+    let message="Hello"                      let message=`Hello`          
+    let name="abc"                           let name=`abc`
+    let text="Hello"+name+"!"                let text=`Hello${name}!`
+    let text="Hello\nhow are you\nGoodbye";  let text=`Hello
+                                                      How are you
+                                                      Goodbye`;
+    let html="<div>"+"<h1>Title</h1>"        let html`<div>
+              +"<p>text</p>"+"<div>"                      <h1>Title</h1>
+                                                          <p>text</p>
+                                                      </div>     -->
+
+<html>
+    <head>
+        <script language="javascript" type="text/javascript">
+            let text=`Hello
+How are you
+Goodbye`;
+            console.log(text);
+            let name=`Hey! ${text}!`
+            console.log(name);
+            
+
+        </script>
+    </head>
+</html>

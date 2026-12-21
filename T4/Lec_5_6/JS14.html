@@ -1,0 +1,22 @@
+<!-- Q.494 -->
+
+<html>
+    <head>
+        <script type="text/javascript" language="javascript">
+            let groceries=[{product:"Maggie",qnt:10,price:30},
+                      {product:"Waffer",qnt:20,price:20},
+                      {product:"Milk",qnt:7,price:37}
+                     ];
+            
+                     let sum=0
+            for(let i in groceries){
+                
+                console.log(groceries[i].product+"("+groceries[i].qnt+" pieces) "+": "+(groceries[i].price*groceries[i].qnt));
+                sum=sum+groceries[i].price*groceries[i].qnt;
+            }
+
+            console.log("Total: "+sum)
+            document.write("Total: "+sum)
+        </script>
+    </head>
+</html>

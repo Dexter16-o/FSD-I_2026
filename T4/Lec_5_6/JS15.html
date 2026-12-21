@@ -1,0 +1,64 @@
+<!-- Arrow Function 
+     Function name=(param1,param2,...paramN)
+     
+    1. Arrow function with Multiple Parameters 
+        const add=(a,b)=>a+b
+        console.log(add(3,4))
+    
+    2.arrow function with single parameter
+        const square=(a)=>a*a
+        console.log(square(3))   
+        
+    3. Functio with No parameters
+        const sayhi=()=>"hello"
+        console.log(sayhi())
+    
+    4. Function with a block body
+        const multiply=(a.b)=>
+                        {                                                                                                           
+                            const result=a*b;
+                            return result
+                        }    
+        console.log(multiply(20,5))
+        -->
+
+<html>
+    <head>
+        <script type="text/javascript" language="javascript">
+            const add=(a,b)=>a+b
+            console.log(add(3,4))
+
+            const square=(a)=>a*a
+            console.log(square(3))
+
+            const sayhi=()=>"hello"
+            console.log(sayhi())
+
+            const multiply=(a,b)=>
+                        {                                                                                                           
+                            const result=a*b;
+                            return result
+                        }    
+            console.log(multiply(20,5))
+
+            const newfun=p=>`val=${p}`;
+            console.log(newfun(30))
+
+            fun1=(val)=>"Hello"+val
+            console.log(fun1(" World"))
+
+            const add1=(j,k)=>`${j+k}`
+            console.log(`Addition=${add1(5,9)}`)
+
+            const add2=(l,m)=>{
+                let ans=l+m
+                return ans
+            }
+            console.log(`Addition=${add2(2,9)}`)
+
+            const sub=(a,b)=>{ans =`${a-b}`}
+            console.log("Ans= "+sub(10,5))
+
+        </script>
+    </head>
+</html>
